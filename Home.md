@@ -56,6 +56,12 @@ Please complete and submit the form to request access today. All submissions wil
 | Kevin Carter | Dev, Ops & Engineering | kevin.carter@rackspace.com | cloudnull | [@cloudnull](https://twitter.com/cloudnull) |
 | Melvin Hillsman | Ops & Engineering | melvin.hillsman@rackspace.com | mrhillsman | [@mrhillsman](https://twitter.com/mrhillsman) |
 
+| Name | Role | Email | IRC Handle & Twitter |
+| --- | --- | --- | --- |
+| Dale Bracey | Ops & Account Management | dale@rackspace.com | irtermite ; [@irtermite](https://twitter.com/irtermite) |
+| Kevin Carter | Dev, Ops & Engineering | kevin.carter@rackspace.com | cloudnull ; [@cloudnull](https://twitter.com/cloudnull) |
+| Melvin Hillsman | Ops & Engineering | melvin.hillsman@rackspace.com | mrhillsman ; [@mrhillsman](https://twitter.com/mrhillsman) |
+
 # Cluster Metrics and Utilization
 ## OSIC-DFW-Cloud-1
 [Grafana Dash for OSIC-DFW-Cloud-1](https://cloud1.osic.org/grafana/)
