@@ -50,7 +50,7 @@ Please complete and submit the form to request access today. All submissions wil
 | Yih Leong Sun | Intel |
 
 ## OSIC Cluster Operations
-| Name | Role | Email | IRC Handle | Twitter |
+| Name | Role | Email | IRC | Twitter |
 | --- | --- | --- | --- | --- |
 | Dale Bracey | Ops & Account Management | dale@rackspace.com | irtermite | [@irtermite](https://twitter.com/irtermite) |
 | Kevin Carter | Dev, Ops & Engineering | kevin.carter@rackspace.com | cloudnull | [@cloudnull](https://twitter.com/cloudnull) |
